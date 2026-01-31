@@ -1,0 +1,190 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7fe84c34-b053-4311-a0b4-05c65e23b075")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 180.34 93.98)
+		(size 24.13 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "03a2a3f1-cac1-4162-8e57-878f6dbbfbd3")
+		(property "Sheetname" "Battery"
+			(at 180.34 93.2684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Battery.kicad_sch"
+			(at 180.34 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 180.34 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "BT_StrainGauge"
+				(path "/7fe84c34-b053-4311-a0b4-05c65e23b075"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 144.78 82.55)
+		(size 26.67 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5cc3c317-cedd-487c-8be7-e8830de8bf77")
+		(property "Sheetname" "MCU"
+			(at 144.78 81.8384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 144.78 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BT_StrainGauge"
+				(path "/7fe84c34-b053-4311-a0b4-05c65e23b075"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 74.93)
+		(size 34.29 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a5101899-f347-4360-9336-2de06412279e")
+		(property "Sheetname" "Amplification+conversion"
+			(at 104.14 74.2184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Amplification.kicad_sch"
+			(at 104.14 118.6946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BT_StrainGauge"
+				(path "/7fe84c34-b053-4311-a0b4-05c65e23b075"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 68.58)
+		(size 36.83 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "faee6add-f288-4a95-9681-332bd99aee8d")
+		(property "Sheetname" "Wheatstone"
+			(at 45.72 67.8684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Wheatstone.kicad_sch"
+			(at 45.72 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BT_StrainGauge"
+				(path "/7fe84c34-b053-4311-a0b4-05c65e23b075"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

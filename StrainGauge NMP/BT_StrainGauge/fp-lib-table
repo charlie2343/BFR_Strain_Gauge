@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SOP65P490X110-8N")(type "KiCad")(uri "/Users/macbook/KiCad/BFR/StrainGauge NMP/LibraryImports/THS4531IDGKR/SOP65P490X110-8N.pretty")(options "")(descr ""))
+  (lib (name "QFN40P300X300X80-21N-D")(type "KiCad")(uri "/Users/macbook/KiCad/BFR/StrainGauge NMP/LibraryImports/LIB_ADS131M02IRUKR/ADS131M02IRUKR/KiCad/QFN40P300X300X80-21N-D.pretty")(options "")(descr ""))
+)

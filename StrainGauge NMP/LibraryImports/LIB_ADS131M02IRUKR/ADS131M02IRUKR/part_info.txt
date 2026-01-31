@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=ADS131M02IRUKR
+PartCategory=Integrated Circuit
+PackageCategory=Quad Flat No-Lead
+PinCount=21
+Version=2.1
+Released=2021-06-12 09:50:08
+Downloaded=2026-01-25 06:03:56
+3D=Y

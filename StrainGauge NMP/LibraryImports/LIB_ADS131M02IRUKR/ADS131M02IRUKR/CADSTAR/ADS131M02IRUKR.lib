@@ -1,0 +1,16 @@
+.ADS131M02IRUKR :1 ;Encoders, Decoders, Multiplexers & Demultiplexers Dual 4-to-1 multiplexer with Schmitt-trigger inputs 16-SOIC -40 to 125
+QFN40P300X300X80-21N-D
+*STM IC
+*NGS
+*PLB 1="AIN0P" 2="AIN0N" 3="AIN1N" 4="AIN1P" 5="NC_1" 6="NC_2" 7="NC_3" 8="NC_4" 9="'SYNC'/'RESET'" 10="'CS'" 11="'DRDY'" 12="SCLK" 13="DOUT" 14="DIN" 15="CLKIN" 16="CAP" 17="DGND" 18="DVDD" 19="AVDD" 20="AGND_1" 21="AGND_2"
+*MXP 21
+*DFN ADS131M02IRUKR
+~!Mouser Part Number (595-ADS131M02IRUKR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/ADS131M02IRUKR?qs=stqOd1AaK78%252BBdKjgiDOxw%3D%3D)
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (ADS131M02IRUKR)
+~!Link Datasheet (https://www.ti.com/lit/ds/symlink/ads131m02.pdf?ts=1623486559369&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DADS131M02IRUKR%2526keyMatch%253DADS131M02IRUKR%2526tisearch%253Dsearch-everything%2526usecase%)
+~!Height (0.8mm)
+~!3D_Model (ADS131M02IRUKR)
+ADS131M02IRUKR
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 15.1!U 14.1!U 13.1!U 12.1!U 11.1!U 21.1!U 20.1!U 19.1!U 18.1!U 17.1!U 16.1!U 
