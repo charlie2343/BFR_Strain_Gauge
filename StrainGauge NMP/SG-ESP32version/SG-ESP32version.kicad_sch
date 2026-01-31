@@ -1,0 +1,430 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7fe84c34-b053-4311-a0b4-05c65e23b075")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 138.43 97.79) (xy 144.78 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e44e6bb-c1a4-443f-aa82-3fd7d6f6aa7f")
+	)
+	(wire
+		(pts
+			(xy 138.43 100.33) (xy 144.78 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f23ec3d-488d-4171-8804-d43a5f448f63")
+	)
+	(wire
+		(pts
+			(xy 138.43 92.71) (xy 144.78 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68be580b-53dd-44e2-817e-e63ded2da34e")
+	)
+	(wire
+		(pts
+			(xy 82.55 86.36) (xy 104.14 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ea08445-61b1-4d12-8613-9f899b4ca65a")
+	)
+	(wire
+		(pts
+			(xy 138.43 105.41) (xy 144.78 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba71af87-2123-440c-9938-b28514f82293")
+	)
+	(wire
+		(pts
+			(xy 138.43 102.87) (xy 144.78 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd4bd0ff-5304-40ce-8cc8-c6eb7d7bd7c3")
+	)
+	(wire
+		(pts
+			(xy 82.55 88.9) (xy 104.14 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2a08c4c-5698-4963-b44c-a476d09e2102")
+	)
+	(wire
+		(pts
+			(xy 138.43 95.25) (xy 144.78 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff6262fa-7137-4a2d-a817-6133983edc3d")
+	)
+	(sheet
+		(at 180.34 93.98)
+		(size 24.13 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "03a2a3f1-cac1-4162-8e57-878f6dbbfbd3")
+		(property "Sheetname" "Battery"
+			(at 180.34 93.2684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Battery.kicad_sch"
+			(at 180.34 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 180.34 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Untitled"
+				(path "/7fe84c34-b053-4311-a0b4-05c65e23b075"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 144.78 82.55)
+		(size 26.67 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5cc3c317-cedd-487c-8be7-e8830de8bf77")
+		(property "Sheetname" "MCU"
+			(at 144.78 81.8384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 144.78 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCK" bidirectional
+			(at 144.78 95.25 180)
+			(uuid "7de00d8d-4268-46bb-a62e-8e1574fc89fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CS" bidirectional
+			(at 144.78 105.41 180)
+			(uuid "0c94da0f-c34a-4196-8d4a-31a26abe8b64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MOSI" bidirectional
+			(at 144.78 102.87 180)
+			(uuid "b51d1fb5-1269-47d9-81d1-485a2f651dbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MISO" bidirectional
+			(at 144.78 92.71 180)
+			(uuid "d8fdca78-77fe-4be8-8739-c5e0cc15e1f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IRQ" bidirectional
+			(at 144.78 100.33 180)
+			(uuid "dd501938-cb30-4d09-bd2a-8d54267cdbc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLKOUT" bidirectional
+			(at 144.78 97.79 180)
+			(uuid "92da49e4-335d-4b0f-8639-a3d6a6310efc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Untitled"
+				(path "/7fe84c34-b053-4311-a0b4-05c65e23b075"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 73.66)
+		(size 34.29 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a5101899-f347-4360-9336-2de06412279e")
+		(property "Sheetname" "Amplification+conversion"
+			(at 104.14 72.9484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Amplification.kicad_sch"
+			(at 104.14 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "S+" input
+			(at 104.14 88.9 180)
+			(uuid "422b3ee6-f799-4fcd-aaa9-be930a5ad2e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "S-" input
+			(at 104.14 86.36 180)
+			(uuid "1215da80-9ce0-41b0-add3-1c186fb5a7db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIN" bidirectional
+			(at 138.43 102.87 0)
+			(uuid "a748c86f-2eaf-4895-afef-b8d29ca654ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{DRDY}" bidirectional
+			(at 138.43 100.33 0)
+			(uuid "e22d64e2-c278-4013-a07c-7e1f96e974e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CLKIN" bidirectional
+			(at 138.43 97.79 0)
+			(uuid "f4754dc2-e806-4970-aaa1-ca4d5f834924")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCLK" bidirectional
+			(at 138.43 95.25 0)
+			(uuid "d8999315-60e6-45e8-9921-fd79bedb9a71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DOUT" bidirectional
+			(at 138.43 92.71 0)
+			(uuid "b8480f1b-1ae5-40a5-bd39-332cacc96e9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CS" bidirectional
+			(at 138.43 105.41 0)
+			(uuid "852bbe15-a325-4d8e-8b70-4c2806e2c843")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Untitled"
+				(path "/7fe84c34-b053-4311-a0b4-05c65e23b075"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 68.58)
+		(size 36.83 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "faee6add-f288-4a95-9681-332bd99aee8d")
+		(property "Sheetname" "Wheatstone"
+			(at 45.72 67.8684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Wheatstone.kicad_sch"
+			(at 45.72 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "S-" output
+			(at 82.55 86.36 0)
+			(uuid "8b8f759d-5c2a-4277-888c-3fe74a7ec908")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "S+" output
+			(at 82.55 88.9 0)
+			(uuid "66a4cb80-bb39-40b7-aff6-9c4a93e2b95d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Untitled"
+				(path "/7fe84c34-b053-4311-a0b4-05c65e23b075"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
